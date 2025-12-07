@@ -1,0 +1,44 @@
+{
+    "env": {
+      "browser": true,
+      "es2021": true
+    },
+    "extends": [
+      "eslint:recommended",
+      "plugin:react/recommended",
+      "plugin:@typescript-eslint/recommended",
+      "prettier"
+    ],
+    "parser": "@typescript-eslint/parser",
+    "parserOptions": {
+      "ecmaVersion": "latest",
+      "sourceType": "module",
+      "ecmaFeatures": { "jsx": true }
+    },
+    "plugins": [
+      "react",
+      "@typescript-eslint",
+      "eslint-plugin-prettier"
+    ],
+    "rules": {
+        "react/react-in-jsx-scope": "off",
+        "react/prop-types": "off",
+        "no-console": "off",
+        "no-debugger": "off",
+        "comma-dangle": "off",    
+        "@typescript-eslint/no-explicit-any": "off",  // Disable any rule
+        "@typescript-eslint/no-non-null-assertion": "off",  // Disable non-null assertion rule
+        "@typescript-eslint/no-unused-vars": "warn",  // warn unused vars rule
+        "no-undef":"off",
+        "prettier/prettier": "off",
+        "linebreak-style": "off",
+        //"comma-dangle": ["warn", "always-multiline"],
+        "react/no-deprecated": "warn"
+    },
+    "settings": {
+      "react": {
+        "version": "detect"
+      }
+    }
+  }
+  
